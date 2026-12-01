@@ -1,6 +1,10 @@
 {
- "at": "2026-11-29T21:35:02.023Z",
+ "at": "2026-12-01T09:39:19.011Z",
  "log": [
+  {
+   "level": "change",
+   "msg": "國泰 CUBE 卡（趣旅行） 更新為最高 3%"
+  },
   {
    "level": "ok",
    "msg": "這就是人生：日本信用卡回饋比較：解析 30 列刷卡回饋"
@@ -19,7 +23,7 @@
   },
   {
    "level": "ok",
-   "msg": "卡優新聞網：日本優惠券整理：解析 18 家店的優惠券"
+   "msg": "卡優新聞網：日本優惠券整理：解析 17 家店的優惠券"
   },
   {
    "level": "ok",
@@ -38,32 +42,20 @@
    "msg": "yamada 優惠券已更新"
   },
   {
-   "level": "change",
-   "msg": "anaduty 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "snowpeak 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "sapporodrug 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "matsukiyo 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "takeya 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "laox 優惠券已更新"
-  },
-  {
    "level": "ok",
    "msg": "LIVE JAPAN：唐吉訶德優惠券：含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%、含稅滿 ¥11,000 折 7%、含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%、含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%"
+  },
+  {
+   "level": "info",
+   "msg": "JCB 活動找不到對應店家：享受 DRUM TAO THEATER KYOTO 「買一送"
+  },
+  {
+   "level": "info",
+   "msg": "JCB 活動找不到對應店家：Booking.com：最高享 20% 旅遊點數回饋"
+  },
+  {
+   "level": "info",
+   "msg": "JCB 活動找不到對應店家：【僅限御尊卡、臻寶卡、尊榮卡、極緻卡持卡人！】 消費滿100"
   },
   {
    "level": "info",
@@ -74,20 +66,8 @@
    "msg": "JCB 活動找不到對應店家：優惠騎乘「LUUP」電動自行車和電動滑板車，享受便利又精彩的"
   },
   {
-   "level": "info",
-   "msg": "JCB 活動找不到對應店家：JCB專屬臻選日本美食禮遇・日本頂級餐廳預約平台OMAKAS"
-  },
-  {
-   "level": "info",
-   "msg": "JCB 活動找不到對應店家：購買 DRUM TAO THEATER KYOTO 門票可享"
-  },
-  {
-   "level": "info",
-   "msg": "JCB 活動找不到對應店家：檳城雙威醫療中心健康禮遇方案！"
-  },
-  {
    "level": "ok",
-   "msg": "JCB 精選優惠：比對到 2 個店家活動"
+   "msg": "JCB 精選優惠：比對到 1 個店家活動"
   },
   {
    "level": "warn",
