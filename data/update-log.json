@@ -1,10 +1,6 @@
 {
- "at": "2026-12-01T09:39:19.011Z",
+ "at": "2026-12-02T16:30:10.721Z",
  "log": [
-  {
-   "level": "change",
-   "msg": "國泰 CUBE 卡（趣旅行） 更新為最高 3%"
-  },
   {
    "level": "ok",
    "msg": "這就是人生：日本信用卡回饋比較：解析 30 列刷卡回饋"
@@ -18,12 +14,8 @@
    "msg": "TAXFREESHOPS.JP（官方合作優惠券）：解析 22 家合作店的優惠券"
   },
   {
-   "level": "ok",
-   "msg": "daikoku 的優惠券圖片已從網頁中還原（138 KB）"
-  },
-  {
-   "level": "ok",
-   "msg": "卡優新聞網：日本優惠券整理：解析 17 家店的優惠券"
+   "level": "error",
+   "msg": "卡優新聞網：日本優惠券整理 失敗：只解析到 0 家店，可能網頁改版"
   },
   {
    "level": "ok",
@@ -35,11 +27,31 @@
   },
   {
    "level": "change",
-   "msg": "edion 優惠券已更新"
+   "msg": "kintetsu 優惠券已更新"
   },
   {
    "level": "change",
-   "msg": "yamada 優惠券已更新"
+   "msg": "laox 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "sapporodrug 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "matsukiyo 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "takeya 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "anaduty 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "snowpeak 優惠券已更新"
   },
   {
    "level": "ok",
