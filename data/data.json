@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T01:58:00.673Z",
- "note": "本次更新 8 項",
+ "updated_at": "2026-12-07T02:09:55.639Z",
+ "note": "本次更新 3 項",
  "payments": [
   {
    "id": "uniopen",
@@ -431,7 +431,7 @@
     "MC",
     "JCB"
    ],
-   "base": 3,
+   "base": 3.5,
    "bonuses": [],
    "cond": "需切換「趣旅行」權益，無上限。",
    "until": "2026-12-31",
@@ -530,7 +530,7 @@
     }
    ],
    "cond": "店家要有 PayPay。3.5% 每筆最好不超過 NT$1,000（單筆上限 35 點）。",
-   "until": "2027-01-03",
+   "until": "2026-12-31",
    "source": "https://www.beurlife.com/2022/09/best-credit-card-to-travel-japan.html",
    "match": [
     "全支付"

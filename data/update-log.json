@@ -1,6 +1,10 @@
 {
- "at": "2026-12-06T01:58:00.673Z",
+ "at": "2026-12-07T02:09:55.639Z",
  "log": [
+  {
+   "level": "change",
+   "msg": "國泰 CUBE 卡（趣旅行） 更新為最高 3.5%"
+  },
   {
    "level": "ok",
    "msg": "這就是人生：日本信用卡回饋比較：解析 30 列刷卡回饋"
@@ -23,7 +27,7 @@
   },
   {
    "level": "ok",
-   "msg": "MATCHA 優惠券：解析 45 張優惠券（另有 6 張已到期或下架，略過）"
+   "msg": "MATCHA 優惠券：解析 46 張優惠券（另有 5 張已到期或下架，略過）"
   },
   {
    "level": "change",
@@ -32,30 +36,6 @@
   {
    "level": "change",
    "msg": "kintetsu 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "anaduty 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "snowpeak 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "sapporodrug 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "matsukiyo 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "takeya 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "laox 優惠券已更新"
   },
   {
    "level": "ok",
