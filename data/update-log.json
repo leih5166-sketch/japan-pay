@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T10:42:50.510Z",
+ "at": "2026-12-12T10:50:18.587Z",
  "log": [
   {
    "level": "ok",
@@ -32,30 +32,6 @@
   {
    "level": "change",
    "msg": "kintetsu 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "anaduty 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "snowpeak 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "sapporodrug 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "matsukiyo 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "takeya 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "laox 優惠券已更新"
   },
   {
    "level": "ok",
