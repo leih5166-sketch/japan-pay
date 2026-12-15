@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T09:15:10.094Z",
+ "at": "2026-12-15T15:10:31.522Z",
  "log": [
   {
    "level": "ok",
@@ -34,32 +34,12 @@
    "msg": "kintetsu 優惠券已更新"
   },
   {
-   "level": "change",
-   "msg": "anaduty 優惠券已更新"
+   "level": "warn",
+   "msg": "LIVE JAPAN：唐吉訶德優惠券 暫時無法連線（HTTP 403）"
   },
   {
-   "level": "change",
-   "msg": "snowpeak 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "sapporodrug 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "matsukiyo 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "takeya 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "laox 優惠券已更新"
-  },
-  {
-   "level": "ok",
-   "msg": "LIVE JAPAN：唐吉訶德優惠券：含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%、含稅滿 ¥11,000 折 7%、含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%、含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%、含稅滿 ¥11,000 折 5%、含稅滿 ¥33,000 折 7%"
+   "level": "info",
+   "msg": "唐吉訶德沿用前次從官方頁取得的優惠券"
   },
   {
    "level": "info",
@@ -114,8 +94,8 @@
    "msg": "找不到優惠券圖片：funasaka（chubu.letsgojp.com：HTTP 403）"
   },
   {
-   "level": "ok",
-   "msg": "LIVE JAPAN 正常"
+   "level": "warn",
+   "msg": "LIVE JAPAN 維修中或無法連線，相關優惠券已加上提示"
   }
  ]
 }
