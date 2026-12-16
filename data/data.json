@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T15:10:31.522Z",
+ "updated_at": "2026-12-16T09:22:42.439Z",
  "note": "本次更新 2 項",
  "payments": [
   {
@@ -349,11 +349,11 @@
      "capText": "每期帳單 NT$400",
      "stores": null,
      "min": null,
-     "until": "2026-12-31"
+     "until": "2027-06-30"
     }
    ],
    "cond": "大戶帳戶需達資產門檻。",
-   "until": "2026-12-31",
+   "until": "2027-06-30",
    "source": "https://www.beurlife.com/2022/09/best-credit-card-to-travel-japan.html",
    "match": [
     "大戶"
@@ -434,7 +434,7 @@
    "base": 3.5,
    "bonuses": [],
    "cond": "需切換「趣旅行」權益，無上限。",
-   "until": "2026-12-31",
+   "until": "2027-06-30",
    "source": "https://www.beurlife.com/2022/09/best-credit-card-to-travel-japan.html",
    "match": [
     "CUBE"
