@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T00:01:28.664Z",
- "note": "部分來源暫時無法更新（1 項），已沿用前次資料",
+ "updated_at": "2026-12-22T02:28:30.913Z",
+ "note": "本次更新 3 項",
  "payments": [
   {
    "id": "uniopen",
@@ -164,11 +164,11 @@
      "capText": "每期帳單 NT$300",
      "stores": null,
      "min": null,
-     "until": "2027-03-31"
+     "until": "2027-06-30"
     }
    ],
    "cond": "需用永豐帳戶扣繳卡費。第四季滿額再加 5% 的登錄已額滿。",
-   "until": "2027-03-31",
+   "until": "2027-06-30",
    "source": "https://www.beurlife.com/2022/09/best-credit-card-to-travel-japan.html",
    "match": [
     "永豐 JCB",
@@ -191,11 +191,11 @@
      "capText": "每期帳單 NT$800",
      "stores": null,
      "min": null,
-     "until": "2026-12-31"
+     "until": "2027-06-30"
     }
    ],
    "cond": "需大戶等級（或資產達門檻）且永豐帳戶扣繳。",
-   "until": "2026-12-31",
+   "until": "2027-06-30",
    "source": "https://www.beurlife.com/2022/09/best-credit-card-to-travel-japan.html",
    "match": [
     "幣倍"
