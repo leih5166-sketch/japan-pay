@@ -1,13 +1,9 @@
 {
- "at": "2026-12-22T02:28:30.913Z",
+ "at": "2026-12-23T00:52:36.008Z",
  "log": [
   {
    "level": "change",
-   "msg": "永豐 JCB 現金回饋卡 更新為最高 5%"
-  },
-  {
-   "level": "change",
-   "msg": "永豐 幣倍卡 更新為最高 6%"
+   "msg": "玉山 Unicard（Up 選） 更新為最高 4.5%"
   },
   {
    "level": "ok",
@@ -22,12 +18,8 @@
    "msg": "TAXFREESHOPS.JP（官方合作優惠券）：解析 22 家合作店的優惠券"
   },
   {
-   "level": "ok",
-   "msg": "daikoku 的優惠券圖片已從網頁中還原（138 KB）"
-  },
-  {
-   "level": "ok",
-   "msg": "卡優新聞網：日本優惠券整理：解析 17 家店的優惠券"
+   "level": "error",
+   "msg": "卡優新聞網：日本優惠券整理 失敗：只解析到 0 家店，可能網頁改版"
   },
   {
    "level": "ok",
@@ -35,7 +27,39 @@
   },
   {
    "level": "change",
+   "msg": "donki 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "biccamera 優惠券已更新"
+  },
+  {
+   "level": "change",
    "msg": "kintetsu 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "laox 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "sapporodrug 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "matsukiyo 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "takeya 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "anaduty 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "snowpeak 優惠券已更新"
   },
   {
    "level": "warn",
