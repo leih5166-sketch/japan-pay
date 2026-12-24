@@ -1,10 +1,6 @@
 {
- "at": "2026-12-23T00:52:36.008Z",
+ "at": "2026-12-24T01:00:07.896Z",
  "log": [
-  {
-   "level": "change",
-   "msg": "玉山 Unicard（Up 選） 更新為最高 4.5%"
-  },
   {
    "level": "ok",
    "msg": "這就是人生：日本信用卡回饋比較：解析 30 列刷卡回饋"
@@ -18,8 +14,12 @@
    "msg": "TAXFREESHOPS.JP（官方合作優惠券）：解析 22 家合作店的優惠券"
   },
   {
-   "level": "error",
-   "msg": "卡優新聞網：日本優惠券整理 失敗：只解析到 0 家店，可能網頁改版"
+   "level": "ok",
+   "msg": "daikoku 的優惠券圖片已從網頁中還原（138 KB）"
+  },
+  {
+   "level": "ok",
+   "msg": "卡優新聞網：日本優惠券整理：解析 17 家店的優惠券"
   },
   {
    "level": "ok",
@@ -27,19 +27,15 @@
   },
   {
    "level": "change",
-   "msg": "donki 優惠券已更新"
-  },
-  {
-   "level": "change",
-   "msg": "biccamera 優惠券已更新"
-  },
-  {
-   "level": "change",
    "msg": "kintetsu 優惠券已更新"
   },
   {
    "level": "change",
-   "msg": "laox 優惠券已更新"
+   "msg": "anaduty 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "snowpeak 優惠券已更新"
   },
   {
    "level": "change",
@@ -55,11 +51,11 @@
   },
   {
    "level": "change",
-   "msg": "anaduty 優惠券已更新"
+   "msg": "laox 優惠券已更新"
   },
   {
    "level": "change",
-   "msg": "snowpeak 優惠券已更新"
+   "msg": "nakagawa 優惠券已更新"
   },
   {
    "level": "warn",
