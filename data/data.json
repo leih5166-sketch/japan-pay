@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T01:43:40.446Z",
- "note": "本次更新 1 項",
+ "updated_at": "2026-12-31T01:25:38.846Z",
+ "note": "部分來源暫時無法更新（1 項），已沿用前次資料",
  "payments": [
   {
    "id": "uniopen",
@@ -1548,14 +1548,6 @@
     "t": "【玉山卡】5% 現金回饋，指定專櫃再現折 5%",
     "d": "每筆消費 5% 現金回饋，化妝品與手錶專區出示護照現折 5%。",
     "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3288",
-    "static": true
-   },
-   {
-    "until": "2026-12-30",
-    "source": null,
-    "t": "【國泰 CUBE 卡】領券消費最高 8% 小樹點回饋",
-    "d": "先在 CUBE App 領取優惠券，切換「秋日遊」或「趣旅行」權益。",
-    "url": "https://www.cathay-cube.com.tw/cathaybk/personal/event/overview/credit-card/shopping/202507/Daimaru2025H2",
     "static": true
    }
   ],
