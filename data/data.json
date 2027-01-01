@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:25:38.846Z",
+ "updated_at": "2027-01-01T01:44:44.646Z",
  "note": "部分來源暫時無法更新（1 項），已沿用前次資料",
  "payments": [
   {
@@ -611,14 +611,6 @@
     "until": null,
     "url": "https://www.taxfreeshops.jp/zhtw/tieup/2",
     "source": "https://www.taxfreeshops.jp/zhtw/tieup/2"
-   },
-   {
-    "until": "2026-12-31",
-    "source": null,
-    "t": "【玉山 Mastercard】單筆滿 ¥30,000 送 ¥2,000",
-    "d": "需先註冊與啟用玉山指定 Mastercard 專屬優惠。",
-    "url": "https://event.esunbank.com.tw/credit/travel/jp_koa.html",
-    "static": true
    }
   ],
   "donki": [
@@ -754,15 +746,7 @@
     "source": "https://www.cardu.com.tw/travel/detail.php?40490"
    }
   ],
-  "daikoku": [
-   {
-    "t": "消費10,000~29,999日圓：退稅10%＋3\b%折扣 起",
-    "d": "1. 消費10,000~29,999日圓：退稅10%＋3\b%折扣；2. 消費30,000~40,000日圓：退稅10%＋5\b%折扣；3. 消費50,000日圓以上：退稅10%＋8\b%折扣。使用方式：出示優惠券並刷樂天信用卡，消費金額達免稅門檻即享免稅10%+最高8%OFF。",
-    "until": "2026-12-31",
-    "url": "https://leih5166-sketch.github.io/japan-pay/data/coupons/daikoku.png",
-    "source": "https://www.cardu.com.tw/travel/detail.php?40490"
-   }
-  ],
+  "daikoku": [],
   "sundrug": [
    {
     "t": "最高可享10%免稅優惠 + 7%折價券，讓您在日本購物更加划算！ /",
@@ -846,6 +830,30 @@
     "d": "需刷 JCB 卡，並依活動頁的規定登錄或出示。",
     "until": null,
     "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/kintetsu_lounge/95525/",
+    "source": [
+     "https://www.specialoffers.jcb/zh-tw/",
+     "https://www.specialoffers.jcb/zh-tw/campaign/"
+    ],
+    "dyn": "jcb",
+    "kind": "card"
+   },
+   {
+    "t": "【刷 JCB 卡】在近鐵百貨領取VIP卡，最高可享10%優惠。",
+    "d": "需刷 JCB 卡，並依活動頁的規定登錄或出示。",
+    "until": null,
+    "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/kintetsu_platinum/90189/",
+    "source": [
+     "https://www.specialoffers.jcb/zh-tw/",
+     "https://www.specialoffers.jcb/zh-tw/campaign/"
+    ],
+    "dyn": "jcb",
+    "kind": "card"
+   },
+   {
+    "t": "【刷 JCB 卡】在近鐵百貨領取VIP卡，最高可享7%優惠。",
+    "d": "需刷 JCB 卡，並依活動頁的規定登錄或出示。",
+    "until": null,
+    "url": "https://www.specialoffers.jcb/zh-tw/campaign/detail/kintetsu/56845/",
     "source": [
      "https://www.specialoffers.jcb/zh-tw/",
      "https://www.specialoffers.jcb/zh-tw/campaign/"
@@ -961,11 +969,11 @@
   ],
   "laox": [
    {
-    "t": "在活動指定店鋪",
-    "d": "購買5,000日圓以上的顧客、可享8%折扣再加免10%*的消費稅。(*輕減稅率對象商品為8%)。使用方式：結帳時直接手機出示優惠券給店員",
-    "until": "2026-12-31",
-    "url": "https://imgcloud.cardu.com.tw/201910/20260322/Cardu_69bff94816410.webp",
-    "source": "https://www.cardu.com.tw/travel/detail.php?40490"
+    "t": "免稅＋5%折扣",
+    "d": "使用條件：免稅条件:在活動指定門店，購買5000日圓以上的顧客，在享受5%折扣的同時，還可以享受免除10%的消費稅。 此優惠券適用於Laox指定門市 此優惠券不能與其他折扣優惠一併使用。 此優惠券不適用於部分商品（遊戲、APPLE產品、名牌手袋、非日…",
+    "until": "2027-12-31",
+    "url": "https://matcha-jp.com/tw/coupon/21",
+    "source": "https://matcha-jp.com/tw/coupon/21"
    }
   ],
   "mitsuioutlet": [
@@ -1026,14 +1034,6 @@
     "d": "使用方式：出示護照至海外顧客櫃台、服務中心或免稅櫃台領取，發行日起 7 天內可無限次使用。未稅 ¥1,000 以下商品、特價品、餐廳等除外。（LIVE JAPAN 網站目前維修中，連結暫時打不開，請稍後再試）",
     "url": "https://livejapan.com/public/operation/coupon/hankyuhanshindepartmentstore/zh-tw.html",
     "btn": "查看優惠",
-    "static": true
-   },
-   {
-    "until": "2026-12-31",
-    "source": null,
-    "t": "【玉山世界卡】博多阪急 7% 優惠",
-    "d": "需事前預約，出示玉山世界卡＋護照。",
-    "url": "https://event.esunbank.com.tw/credit/travel/jp_koa.html",
     "static": true
    }
   ],
@@ -1168,13 +1168,6 @@
    }
   ],
   "tomods": [
-   {
-    "t": "免稅＋最高 18%折扣",
-    "d": "使用條件：結帳時請出示此優惠券，付款完成後恕無法提供折扣。 部分商品恕無法使用此優惠券 本優惠券恕無法與其他優惠同時使用 Tomod’s藥妝於東京及周邊地區擁有超過250家門市，是東京知名的連鎖藥妝店。Tomod’s藥妝提供藥品保健品、美妝保養品、生…",
-    "until": "2026-12-31",
-    "url": "https://matcha-jp.com/tw/coupon/148",
-    "source": "https://matcha-jp.com/tw/coupon/148"
-   },
    {
     "until": null,
     "source": null,
@@ -1403,35 +1396,8 @@
     "direct": true
    }
   ],
-  "jungle": [
-   {
-    "until": "2026-12-31",
-    "source": "https://go.flyasia.co/jungle/blog",
-    "t": "最高 15% OFF",
-    "d": "秋葉原等地的 JUNGLE 玩具、模型店。",
-    "url": "https://cdn.lihi.io/dXNlcl8yMjg5NA==/1795510855782.png",
-    "static": true,
-    "direct": true
-   }
-  ],
-  "parismiki": [
-   {
-    "t": "免稅＋5%折扣",
-    "d": "使用條件：※ 僅限指定店舖使用 ※ 結賬後不能使用優惠券，請務必在結賬前出示。 ※ 不能和其他優惠券同時使用。 ※ 結賬後，不能因客人主觀原因退貨或退款，望您知悉。 ※ 其他未盡事宜，以店舖當日告知為准。 適用門店 巴黎三城 日本橋本店 〒103-0…",
-    "until": "2026-12-31",
-    "url": "https://matcha-jp.com/tw/coupon/129",
-    "source": "https://matcha-jp.com/tw/coupon/129"
-   },
-   {
-    "until": "2026-12-31",
-    "source": "https://go.flyasia.co/parismiki/blog",
-    "t": "再 3% OFF",
-    "d": "FlyAsia 整理的 Paris Miki 眼鏡優惠券。",
-    "url": "https://cdn.lihi.io/dXNlcl8yMjg5NA%3D%3D/1797466917908.png",
-    "static": true,
-    "direct": true
-   }
-  ],
+  "jungle": [],
+  "parismiki": [],
   "ohga": [
    {
     "until": "2028-12-31",
@@ -1452,15 +1418,7 @@
     "source": "https://matcha-jp.com/tw/coupon/92"
    }
   ],
-  "auto-1xcp5ev": [
-   {
-    "t": "免稅＋5%折扣",
-    "d": "使用條件：僅適用於購買店內商品滿10000日圓（不含稅）以上的顧客 可使用優惠券的店舖如下: 台場購物廣場店 神戶Marui店 AMU PLAZA博多店 西銀座店 天神地下街店 LUMINE新宿店 札幌Parco店 河原町OPA店 羽田機場1航廈店 …",
-    "until": "2026-12-31",
-    "url": "https://matcha-jp.com/tw/coupon/119",
-    "source": "https://matcha-jp.com/tw/coupon/119"
-   }
-  ],
+  "auto-1xcp5ev": [],
   "auto-82bh98": [
    {
     "t": "免稅＋最高 17%折扣",
@@ -1533,24 +1491,7 @@
     "direct": false
    }
   ],
-  "daimarufukuoka": [
-   {
-    "until": "2026-12-31",
-    "source": null,
-    "t": "【台新卡】免稅 10%＋5% 現金回饋，指定專櫃再現折 5%",
-    "d": "東館 1 樓化妝品、4 樓手錶專區現折 5%。限實體卡或 Apple Pay 等綁定信用卡。",
-    "url": "https://mkpcard.taishinbank.com.tw/tscccms/promotion/detail/WM_20240411145335571",
-    "static": true
-   },
-   {
-    "until": "2026-12-31",
-    "source": null,
-    "t": "【玉山卡】5% 現金回饋，指定專櫃再現折 5%",
-    "d": "每筆消費 5% 現金回饋，化妝品與手錶專區出示護照現折 5%。",
-    "url": "https://www.esunbank.com/zh-tw/personal/credit-card/discount/shopInfo?sno=3288",
-    "static": true
-   }
-  ],
+  "daimarufukuoka": [],
   "ashibinaa": [
    {
     "until": null,
