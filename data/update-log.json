@@ -1,9 +1,37 @@
 {
- "at": "2027-01-01T01:44:44.646Z",
+ "at": "2027-01-02T01:45:26.186Z",
  "log": [
   {
-   "level": "error",
-   "msg": "這就是人生：日本信用卡回饋比較 失敗：只解析到 0 列，可能網頁改版，刷卡資料沿用舊值"
+   "level": "change",
+   "msg": "中信 uniopen 聯名卡 更新為最高 6%"
+  },
+  {
+   "level": "change",
+   "msg": "星展 eco 永續卡 更新為最高 5%"
+  },
+  {
+   "level": "change",
+   "msg": "星展 傳說對決卡 更新為最高 5%"
+  },
+  {
+   "level": "change",
+   "msg": "富邦 Costco 聯名卡 更新為最高 5%"
+  },
+  {
+   "level": "change",
+   "msg": "中信 LINE Pay 卡 更新為最高 5%"
+  },
+  {
+   "level": "change",
+   "msg": "樂天 Panda J 卡 更新為最高 4%"
+  },
+  {
+   "level": "change",
+   "msg": "國泰 CUBE 卡（趣旅行） 更新為最高 3%"
+  },
+  {
+   "level": "ok",
+   "msg": "這就是人生：日本信用卡回饋比較：解析 28 列刷卡回饋"
   },
   {
    "level": "info",
@@ -14,8 +42,8 @@
    "msg": "TAXFREESHOPS.JP（官方合作優惠券）：解析 22 家合作店的優惠券"
   },
   {
-   "level": "ok",
-   "msg": "卡優新聞網：日本優惠券整理：解析 10 家店的優惠券"
+   "level": "error",
+   "msg": "卡優新聞網：日本優惠券整理 失敗：只解析到 0 家店，可能網頁改版"
   },
   {
    "level": "ok",
@@ -27,11 +55,23 @@
   },
   {
    "level": "change",
-   "msg": "daikoku 優惠券已更新"
+   "msg": "sapporodrug 優惠券已更新"
   },
   {
    "level": "change",
-   "msg": "laox 優惠券已更新"
+   "msg": "matsukiyo 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "takeya 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "anaduty 優惠券已更新"
+  },
+  {
+   "level": "change",
+   "msg": "snowpeak 優惠券已更新"
   },
   {
    "level": "warn",
